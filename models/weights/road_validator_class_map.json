@@ -1,0 +1,10 @@
+{
+    "class_to_idx": {
+        "invalid_image": 0,
+        "valid_road_surface": 1
+    },
+    "idx_to_class": {
+        "0": "invalid_image",
+        "1": "valid_road_surface"
+    }
+}

@@ -1,0 +1,172 @@
+{
+    "image": "data\\processed\\yolo\\images\\val\\India_000052.jpg",
+    "image_width": 720,
+    "image_height": 720,
+    "detections": [
+        {
+            "class_id": 0,
+            "class_name": "D00_longitudinal_crack",
+            "confidence": 0.6845490336418152,
+            "bbox": [
+                557.9163818359375,
+                539.7254638671875,
+                720.0,
+                707.849365234375
+            ]
+        },
+        {
+            "class_id": 2,
+            "class_name": "D20_alligator_crack",
+            "confidence": 0.6729201078414917,
+            "bbox": [
+                312.9413757324219,
+                513.8179321289062,
+                602.2091674804688,
+                689.1224975585938
+            ]
+        },
+        {
+            "class_id": 3,
+            "class_name": "D40_pothole",
+            "confidence": 0.6649288535118103,
+            "bbox": [
+                410.83087158203125,
+                503.60821533203125,
+                502.964111328125,
+                535.7919921875
+            ]
+        },
+        {
+            "class_id": 3,
+            "class_name": "D40_pothole",
+            "confidence": 0.6560613512992859,
+            "bbox": [
+                601.0159301757812,
+                537.1104736328125,
+                673.994140625,
+                567.4346923828125
+            ]
+        },
+        {
+            "class_id": 3,
+            "class_name": "D40_pothole",
+            "confidence": 0.4687027931213379,
+            "bbox": [
+                401.2940673828125,
+                592.1796875,
+                450.5278625488281,
+                626.6597290039062
+            ]
+        },
+        {
+            "class_id": 3,
+            "class_name": "D40_pothole",
+            "confidence": 0.35409143567085266,
+            "bbox": [
+                398.93157958984375,
+                464.7012939453125,
+                469.5445556640625,
+                493.1815490722656
+            ]
+        }
+    ],
+    "priority_summary": {
+        "overall_score": 1.0,
+        "overall_priority": "Critical",
+        "recommendation": "Immediate repair recommended. Road section should be inspected urgently.",
+        "damage_count": 6,
+        "items": [
+            {
+                "damage_code": "D00",
+                "damage_name": "Longitudinal crack",
+                "class_name": "D00_longitudinal_crack",
+                "confidence": 0.6845,
+                "area_ratio": 0.052566,
+                "severity_score": 0.372,
+                "priority": "Medium",
+                "bbox": [
+                    557.92,
+                    539.73,
+                    720.0,
+                    707.85
+                ]
+            },
+            {
+                "damage_code": "D20",
+                "damage_name": "Alligator crack",
+                "class_name": "D20_alligator_crack",
+                "confidence": 0.6729,
+                "area_ratio": 0.09782,
+                "severity_score": 0.6168,
+                "priority": "High",
+                "bbox": [
+                    312.94,
+                    513.82,
+                    602.21,
+                    689.12
+                ]
+            },
+            {
+                "damage_code": "D40",
+                "damage_name": "Pothole",
+                "class_name": "D40_pothole",
+                "confidence": 0.6649,
+                "area_ratio": 0.00572,
+                "severity_score": 0.4869,
+                "priority": "Medium",
+                "bbox": [
+                    410.83,
+                    503.61,
+                    502.96,
+                    535.79
+                ]
+            },
+            {
+                "damage_code": "D40",
+                "damage_name": "Pothole",
+                "class_name": "D40_pothole",
+                "confidence": 0.6561,
+                "area_ratio": 0.004269,
+                "severity_score": 0.4753,
+                "priority": "Medium",
+                "bbox": [
+                    601.02,
+                    537.11,
+                    673.99,
+                    567.43
+                ]
+            },
+            {
+                "damage_code": "D40",
+                "damage_name": "Pothole",
+                "class_name": "D40_pothole",
+                "confidence": 0.4687,
+                "area_ratio": 0.003275,
+                "severity_score": 0.3404,
+                "priority": "Medium",
+                "bbox": [
+                    401.29,
+                    592.18,
+                    450.53,
+                    626.66
+                ]
+            },
+            {
+                "damage_code": "D40",
+                "damage_name": "Pothole",
+                "class_name": "D40_pothole",
+                "confidence": 0.3541,
+                "area_ratio": 0.003879,
+                "severity_score": 0.2624,
+                "priority": "Medium",
+                "bbox": [
+                    398.93,
+                    464.7,
+                    469.54,
+                    493.18
+                ]
+            }
+        ]
+    },
+    "annotated_image": "docs\\assets\\India_000052_prediction.jpg"
+}

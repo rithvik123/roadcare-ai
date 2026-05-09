@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large datasets
+data/raw/
+data/external/
+data/interim/
+data/processed/
+data/road_validator/
+
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Training and inference outputs
+runs/
+outputs/
+
+# Keep documentation assets
+!docs/
+!docs/assets/
+!docs/assets/*
+
+# Root-level pretrained YOLO weights
+yolo*.pt
+yolov8*.pt
+
+# Model weights
+# Ignore all .pt model weights except final deployment models
+models/weights/*.pt
+!models/weights/best.pt
+!models/weights/road_validator_mobilenetv2.pt
+
+# Keep validator class map
+!models/weights/road_validator_class_map.json
+
+# Logs
+*.log

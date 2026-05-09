@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+pyyaml
+streamlit
+tqdm
+lxml
